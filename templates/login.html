@@ -1,0 +1,29 @@
+
+{% extends 'layout.html' %}
+{% block title %}
+login
+{% endblock title %}
+{% block content %}   
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <input type="text" name="" id="">
+        <label for="text">USerName:</label>
+    </div>
+    <div>
+        <input type="text" name="" id="">
+        <label for="text">Password:</label>
+    </div>
+    <div class="button-group">
+        <a href="{% url 'home' %}" class="home-btn">Back</a>
+        <button type="submit" class="login-btn">Login</button>
+    </div>
+</body>
+</html>
+{% endblock content %}

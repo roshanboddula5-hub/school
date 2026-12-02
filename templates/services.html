@@ -1,0 +1,27 @@
+
+{% extends 'layout.html' %}
+{% block title %}
+services
+{% endblock title %}
+{% block content %}
+<a href="{% url 'home'%}">Back</a>
+<p>
+  <a class="btn btn-primary" data-toggle="collapse" href="#multiCollapseExample1" role="button" aria-expanded="false" aria-controls="multiCollapseExample1">Python</a>
+  <button class="btn btn-primary" type="button" data-toggle="collapse" data-target="#multiCollapseExample2" aria-expanded="false" aria-controls="multiCollapseExample2">Django</button>
+  <button class="btn btn-primary" type="button" data-toggle="collapse" data-target=".multi-collapse" aria-expanded="false" aria-controls="multiCollapseExample1 multiCollapseExample2">close all</button>
+</p>
+<div class="row">
+  <div class="col">
+    <div class="collapse multi-collapse" id="multiCollapseExample1">
+      <div class="card card-body">
+        Python is a popular, high-level, general-purpose programming language known for its simple and readable syntax. Created by Guido van Rossum and first released in 1991, it is designed to look like plain English, making it easy to learn and write      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="collapse multi-collapse" id="multiCollapseExample2">
+      <div class="card card-body">
+        Django is a free, open-source Python web framework designed to help developers build secure, scalable websites and backend APIs quickly. Created in 2005 by Adrian Holovaty and Simon Willison, it follows the "batteries-included" philosophy by bundling almost everything a web developer needs right out of the box.      </div>
+    </div>
+  </div>
+</div>  
+{% endblock content %}
